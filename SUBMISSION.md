@@ -2,6 +2,7 @@
 
 - **Candidate:** Vipul Sharma, vipulsharma936@gmail.com
 - **Role:** Full Stack Product Engineer
+- **Live app:** https://ajaia-docs-woad-rho.vercel.app
 - **Code:** https://github.com/vipulroxx/ajaia-docs
 
 The portal's timer ran out before this was finished, so it was completed late, on 26 December 2026.

@@ -2,6 +2,8 @@
 
 A small shared document editor. People can write formatted documents, import existing files, and share a document with someone else as a viewer or an editor.
 
+Live app: https://ajaia-docs-woad-rho.vercel.app
+
 There are no passwords. Pick one of three demo accounts (Ava, Ben or Priya) on the first screen. To see sharing from both sides, open a second account in a private window.
 
 ## What it does
